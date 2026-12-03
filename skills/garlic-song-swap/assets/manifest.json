@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "assets/product/pouch-views.png",
+      "sha256": "2eb2fa8a57d5fed8cc93191df92a1c46f2a508ad6ed17fe665791771f93fb11c",
+      "bytes": 2377761,
+      "roles": [
+        "product_pouch",
+        "default_pouch_reference",
+        "pouch_views"
+      ]
+    },
+    {
+      "path": "assets/product/pouch-hand-scale.png",
+      "sha256": "b634a6ce37e9b74311e88ac5fbbc008a1ca59687701af53e69f4698f410a6935",
+      "bytes": 2129890,
+      "roles": [
+        "product_pouch",
+        "default_pouch_reference",
+        "pouch_hand_scale"
+      ]
+    },
+    {
+      "path": "assets/product/softgels-hand.png",
+      "sha256": "db8f0460a13dfb62f41d7f3d2b91853e77b31150862e44740b3e7d61d95fdfa8",
+      "bytes": 2074514,
+      "roles": [
+        "product_softgels",
+        "softgels_hand"
+      ]
+    },
+    {
+      "path": "assets/nutrisecret-formula.png",
+      "sha256": "d57625fcae3f9dfd2c750a0aa07d037e12e3db95bad8215abae9d85b28f7df01",
+      "bytes": 271954,
+      "roles": [
+        "formula_visual"
+      ]
+    },
+    {
+      "path": "assets/nutrisecret-product-detail-page.png",
+      "sha256": "b81ec8b55d0b3c3ccf910e374d89d683ea7ffab8c9b3a52d9f6dee7d07d4f755",
+      "bytes": 1444280,
+      "roles": [
+        "screen_page_reference"
+      ]
+    },
+    {
+      "path": "assets/competitors/resilia-pouch-source.jpg",
+      "sha256": "165f532894e59592e6571960b0b91067a50d388eafc2060bf84ee354f07b8b7e",
+      "bytes": 34370,
+      "roles": [
+        "competitor_detection_only"
+      ]
+    },
+    {
+      "path": "assets/detection/resilia-anchor.png",
+      "sha256": "1f8fa966776a82f45d6a5321a562f00094fdad5dd2f047bee249636a2f48d3d9",
+      "bytes": 169619,
+      "roles": [
+        "competitor_detection_only",
+        "timecode_detection_anchor"
+      ]
+    },
+    {
+      "path": "assets/detection/gemini-prompt.txt",
+      "sha256": "2c982ecc9820dc37063812beea6419a9c62a3df0800a021a978b74d06ad2c568",
+      "bytes": 2092,
+      "roles": [
+        "timecode_detection_prompt"
+      ]
+    },
+    {
+      "path": "assets/product-profile.json",
+      "sha256": "32e016b1f37d506d80fa4e65c2a7ff41cf40ada199ffcdab5eafca4bc7d7292e",
+      "bytes": 9037,
+      "roles": [
+        "product_facts"
+      ]
+    },
+    {
+      "path": "assets/fonts/LiberationSans-Bold.ttf",
+      "sha256": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+      "bytes": 414456,
+      "roles": [
+        "timecode_font",
+        "audit_font"
+      ]
+    },
+    {
+      "path": "assets/fonts/Anton-Regular.ttf",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "bytes": 170812,
+      "roles": [
+        "caption_condensed_font"
+      ]
+    },
+    {
+      "path": "assets/fonts/LICENSE-Liberation.txt",
+      "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+      "bytes": 4414,
+      "roles": [
+        "font_license"
+      ]
+    }
+  ]
+}
