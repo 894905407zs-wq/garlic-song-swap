@@ -19,7 +19,7 @@ PYTHON scripts/launch.py lyric_changes.py show --source-asr RUN/audio/source.wor
 |---|---|
 | 被推荐产品的品牌名 | `Resilia`（4 音节）→ **`NutriSecret`**（4 音节，完美对齐） |
 | **服用量（每日/每次粒数）** | `two softgels` → **`three softgels`**；`two of these` → **`three of these`**；`two every morning` → **`three every morning`**（单音节 `two` → `three`，完美对齐） |
-| 冲突粒数 / 总剂量 / 供应天数 | `60 softgels` → `180 softgels`；`30-day supply` / `one-month supply` → `60-day supply` / `two-month supply`；竞品冲突毫克数 → `2,150 milligrams` / `1,200 milligrams garlic extract` / `200 milligrams ubiquinol` |
+| 冲突粒数 / 总剂量 / 供应天数 | `60 softgels` → `180 softgels`；`30-day supply` / `one-month supply` → `60-day supply` / `two-month supply`；竞品冲突毫克数 → `2,050 milligrams` / `1,200 milligrams garlic extract` / `100 milligrams ubiquinol` |
 | 冲突剂型 / 容器（仅当源片非软胶囊或非袋装时） | `drops` / `dropper` / `tincture` → `softgels`；`bottle` → `pouch` |
 | NutriSecret 没有的其他点名成分 | 换为我方成分之一：`Aged Garlic` / `CoQ10 Ubiquinol` / `Olive Leaf` / `Black Seed Oil` / `Vitamin K2` |
 | 买一/二/三送一等赠送促销 | 删掉该短语（不换别的优惠）；整句只有赠送促销就标 `deleted: true` |

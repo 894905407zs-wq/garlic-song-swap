@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "assets/product/pouch-views.png",
-      "sha256": "2eb2fa8a57d5fed8cc93191df92a1c46f2a508ad6ed17fe665791771f93fb11c",
-      "bytes": 2377761,
+      "sha256": "99d6aa9be14ae19b9d76502389eed5545fd4413e8848f9d1adb8efc55ac86df5",
+      "bytes": 5050689,
       "roles": [
         "product_pouch",
         "default_pouch_reference",
@@ -13,8 +13,8 @@
     },
     {
       "path": "assets/product/pouch-hand-scale.png",
-      "sha256": "b634a6ce37e9b74311e88ac5fbbc008a1ca59687701af53e69f4698f410a6935",
-      "bytes": 2129890,
+      "sha256": "38a1a0f9a2fc4d5d9c0b33c5106cbb23d857b4ed1ca2afb75d3f83900ee9e217",
+      "bytes": 1305031,
       "roles": [
         "product_pouch",
         "default_pouch_reference",
@@ -23,8 +23,8 @@
     },
     {
       "path": "assets/product/softgels-hand.png",
-      "sha256": "db8f0460a13dfb62f41d7f3d2b91853e77b31150862e44740b3e7d61d95fdfa8",
-      "bytes": 2074514,
+      "sha256": "1c7736571531f3f50a7dbab653aa2ad4cc0e6e355cae5762856cecde4f42b17d",
+      "bytes": 4006963,
       "roles": [
         "product_softgels",
         "softgels_hand"
@@ -32,16 +32,16 @@
     },
     {
       "path": "assets/nutrisecret-formula.png",
-      "sha256": "d57625fcae3f9dfd2c750a0aa07d037e12e3db95bad8215abae9d85b28f7df01",
-      "bytes": 271954,
+      "sha256": "56d8ba091d92301d4d77a9b0898b3e04a96dd2c2eaedf059a021484976444d7d",
+      "bytes": 403882,
       "roles": [
         "formula_visual"
       ]
     },
     {
       "path": "assets/nutrisecret-product-detail-page.png",
-      "sha256": "b81ec8b55d0b3c3ccf910e374d89d683ea7ffab8c9b3a52d9f6dee7d07d4f755",
-      "bytes": 1444280,
+      "sha256": "d4f36dcac6a11158c5aaa2edef47242d0b19cf29bab903f1777ec039fe36c482",
+      "bytes": 2433208,
       "roles": [
         "screen_page_reference"
       ]
@@ -73,8 +73,8 @@
     },
     {
       "path": "assets/product-profile.json",
-      "sha256": "c76efb9634443bcb56623598c6b2f2caeb9ab55934dc413add7cd6e2644c09cf",
-      "bytes": 9095,
+      "sha256": "d6694d26660c5ee02c53a4a739c4f1f6c1e5bc8995985877c39ffb4f0a6e096c",
+      "bytes": 9061,
       "roles": [
         "product_facts"
       ]

@@ -1,6 +1,6 @@
 ---
 name: 音乐剧-resilia大蒜换NutriSecret大蒜
-description: "音乐剧-resilia大蒜换NutriSecret大蒜（原 garlic-song-swap，Antigravity 原生零 Gemini 版）：把英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 NutriSecret® Aged Odorless Garlic（180 Softgels，60-Day Supply，每份 3 粒含 2,150 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）成片。所有视觉与音频识别/审片步骤均由当前 Antigravity Agent 直接用 read_file 看视频/帧板与听音轨执行（零外部 Gemini/Flash/Aiberm）；非整数帧率或 VFR 原片在 init 时静默无损音轨转为严格 30fps CFR 后一并全量执行；每段原片去字幕作参考，agent 写五段式提示词，视频生成固定只走 100x 渠道 `100x-minimax-h3`（`standard` / `768P` / `9:16`），禁用外部 APIMART 视频生成，有穿帮只重做那一个镜头；纯掌心/指尖 2 粒软胶囊且无竞品袋/无品牌字的特写镜头直接保留原片，其余需要换画面的软胶囊/倒粒镜头统一换成 3 粒半透明宝石红色软胶囊；原曲不重唱，仅 Suno replaceMusic 走 APIMART 只把品牌名（Resilia → NutriSecret）、服用量（two softgels / two of these → three softgels / three of these）、冲突粒数/总剂量/供应天数、冲突剂型与非我方成分句嫁接回原曲（20 个月发酵工艺与 S-allylcysteine 科普机制、dark amber、包装颜色词、常规折扣与质保期不改）；原时间轴回剪，生成段与保留镜头均按原片字体/字号/黑描边/逐词彩色高亮/固定基线像素级重画改词字幕，漂浮水印盖 NUTRISECRET；每批任务终审后必须交付单页三栏 Range HTTP 批量审片看板（`compare_board.py --runs ... --serve`，无首页跳转，左侧批量视频导览 + 顶部实时词级改词对照条 + 右侧跟随播放自动跳转与逐段意见输入框 + 一键复制全部意见）。触发词：音乐剧-resilia大蒜换NutriSecret大蒜、garlic-song-swap、Resilia 大蒜换 NutriSecret、大蒜音乐剧换品、陈年大蒜换品。"
+description: "音乐剧-resilia大蒜换NutriSecret大蒜（原 garlic-song-swap，Antigravity 原生零 Gemini 版）：把英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 NutriSecret® Aged Odorless Garlic（180 Softgels，60-Day Supply，每份 3 粒含 2,050 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）成片。所有视觉与音频识别/审片步骤均由当前 Antigravity Agent 直接用 read_file 看视频/帧板与听音轨执行（零外部 Gemini/Flash/Aiberm）；非整数帧率或 VFR 原片在 init 时静默无损音轨转为严格 30fps CFR 后一并全量执行；每段原片去字幕作参考，agent 写五段式提示词，视频生成固定只走 100x 渠道 `100x-minimax-h3`（`standard` / `768P` / `9:16`），禁用外部 APIMART 视频生成，有穿帮只重做那一个镜头；纯掌心/指尖 2 粒软胶囊且无竞品袋/无品牌字的特写镜头直接保留原片，其余需要换画面的软胶囊/倒粒镜头统一换成 3 粒半透明宝石红色软胶囊；原曲不重唱，仅 Suno replaceMusic 走 APIMART 只把品牌名（Resilia → NutriSecret）、服用量（two softgels / two of these → three softgels / three of these）、冲突粒数/总剂量/供应天数、冲突剂型与非我方成分句嫁接回原曲（20 个月发酵工艺与 S-allylcysteine 科普机制、dark amber、包装颜色词、常规折扣与质保期不改）；原时间轴回剪，生成段与保留镜头均按原片字体/字号/黑描边/逐词彩色高亮/固定基线像素级重画改词字幕，漂浮水印盖 NUTRISECRET；每批任务终审后必须交付单页三栏 Range HTTP 批量审片看板（`compare_board.py --runs ... --serve`，无首页跳转，左侧批量视频导览 + 顶部实时词级改词对照条 + 右侧跟随播放自动跳转与逐段意见输入框 + 一键复制全部意见）。触发词：音乐剧-resilia大蒜换NutriSecret大蒜、garlic-song-swap、Resilia 大蒜换 NutriSecret、大蒜音乐剧换品、陈年大蒜换品。"
 metadata:
   version: "1.1.0"
 ---
@@ -43,7 +43,7 @@ metadata:
   - **必改**：
     - 品牌名：`Resilia`（4 音节）→ **`NutriSecret`**（4 音节，完美对齐）；
     - **服用量**：`two softgels` / `two of these` / `two every morning` → **`three softgels`** / **`three of these`** / **`three every morning`**（单音节 `two` → `three` 完美对拍）；
-    - **冲突粒数 / 总剂量 / 供应天数**：如 `60 softgels` → `180 softgels`、`30-day / one-month supply` → `60-day / two-month supply`、竞品冲突毫克数 → `2,150 milligrams` / `1,200 milligrams garlic extract` / `200 milligrams ubiquinol`；
+    - **冲突粒数 / 总剂量 / 供应天数**：如 `60 softgels` → `180 softgels`、`30-day / one-month supply` → `60-day / two-month supply`、竞品冲突毫克数 → `2,050 milligrams` / `1,200 milligrams garlic extract` / `100 milligrams ubiquinol`；
     - 非软胶囊/非袋装时的形态与用法词（如 `drops`/`bottle` → `softgels`/`pouch`）；
     - NutriSecret 不含的**其他**点名成分；
     - 买 X 送 Y 等赠送促销（直接删掉）。

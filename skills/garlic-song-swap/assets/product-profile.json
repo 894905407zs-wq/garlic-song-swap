@@ -48,7 +48,7 @@
     "units_per_pouch": 180,
     "servings_per_container": 60,
     "serving_size": "3 softgels daily, preferably with a meal",
-    "active_complex_claim_as_printed": "2,150 mg per serving (4-ingredient active complex: garlic extract 1,200 mg + olive leaf extract 500 mg + black seed oil 250 mg + CoQ10 ubiquinol 200 mg; excludes 180 mcg Vitamin K2 MK-7)",
+    "active_complex_claim_as_printed": "2,050 mg per serving (4-ingredient active complex: garlic extract 1,200 mg + olive leaf extract 500 mg + black cumin/seed oil 250 mg + CoQ10 ubiquinol 100 mg; excludes 180 mcg Vitamin K2 MK-7)",
     "softgel": "translucent ruby-red smooth oval softgel, roughly the length of an adult thumb pad, taken 3 softgels daily",
     "front_badges": [
       "Heart Health*",
@@ -96,15 +96,17 @@
       "standardized": "Standardized to a Minimum of 20% Oleuropein (at least 100 mg oleuropein per serving)"
     },
     {
-      "name": "Black Seed (Nigella sativa) Seed Oil",
+      "name": "Black Cumin (Nigella sativa) Seed Oil",
       "aliases": [
         "black seed",
         "black seed oil",
+        "black cumin",
+        "black cumin seed oil",
         "nigella sativa",
         "thymoquinone"
       ],
       "amount_mg": 250,
-      "standardized": "Standardized to a Minimum of 2% Thymoquinone (at least 5 mg thymoquinone per serving)"
+      "standardized": "250 mg per three-softgel serving"
     },
     {
       "name": "Coenzyme Q10 (as Ubiquinol)",
@@ -114,8 +116,8 @@
         "ubiquinol",
         "coq10 ubiquinol"
       ],
-      "amount_mg": 200,
-      "standardized": "200 mg ubiquinol per three-softgel serving"
+      "amount_mg": 100,
+      "standardized": "100 mg ubiquinol per three-softgel serving"
     },
     {
       "name": "Vitamin K (as Menaquinone-7 [MK-7])",
@@ -145,7 +147,7 @@
     "must_change": [
       "competitor brand name (e.g. Resilia -> NutriSecret, 4 syllables to 4 syllables)",
       "serving size count (e.g. two softgels -> three softgels; two of these -> three of these; two every morning -> three every morning; 1 syllable to 1 syllable)",
-      "conflicting pouch count / supply duration / milligram dosage (e.g. 60 softgels -> 180 softgels; 30-day / one-month supply -> 60-day / two-month supply; conflicting mg claims -> 2,150 mg / 1,200 mg garlic extract / 200 mg ubiquinol)",
+      "conflicting pouch count / supply duration / milligram dosage (e.g. 60 softgels -> 180 softgels; 30-day / one-month supply -> 60-day / two-month supply; conflicting mg claims -> 2,050 mg / 1,200 mg garlic extract / 100 mg ubiquinol)",
       "conflicting dosage form or container if source is not pouch+softgels (e.g. drops/dropper/tincture -> softgels; bottle -> pouch)",
       "named ingredients absent from NutriSecret other than aged-garlic fermentation/SAC educational lines (swap to aged garlic / CoQ10 ubiquinol / olive leaf / black seed oil / vitamin K2)",
       "buy-X-get-Y free-gift promotions (delete phrase or mark deleted: true)"
@@ -182,6 +184,6 @@
     "pouch_views_only": "assets/product/pouch-views.png",
     "softgels": "assets/product/softgels-hand.png",
     "screen_page": "assets/nutrisecret-product-detail-page.png",
-    "note": "Default pouch shots upload both pouch-views.png (appearance) and pouch-hand-scale.png (hand scale & grip); pure tabletop no-hand shots may use pouch_views_only if a ghost hand appears; softgels-hand.png provides ruby-red oval softgel appearance and size reference (generate exactly 3 softgels per serving)."
+    "note": "Default pouch shots upload both pouch-views.png (appearance) and pouch-hand-scale.png (hand scale & grip); pure tabletop no-hand shots may use pouch_views_only if a ghost hand appears; softgels-hand.png depicts 3 translucent ruby-red oval softgels in an open palm."
   }
 }

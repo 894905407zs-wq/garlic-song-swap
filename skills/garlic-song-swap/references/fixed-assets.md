@@ -7,7 +7,7 @@
 | 自立袋外观（无手正反面） | `product/pouch-views.png`（无手清晰正反面图，红棕边框配米白正面 `NutriSecret AGED ODORLESS GARLIC`，生成时固定仅取左侧正面） |
 | 自立袋手持比例（真手拿袋） | `product/pouch-hand-scale.png`（真手手持正反面灰底图，仅管袋身与手掌的比例和握法） |
 | 3 粒宝石红软胶囊特写 | `product/softgels-hand.png`（掌心半透明宝石红色椭圆形软胶囊外观与大小实拍参考图，按每份 3 粒生成） |
-| 成分表事实证据 | `nutrisecret-formula.png`（清晰 Supplement Facts：180 Softgels / Serving Size 3 Softgels / 60 Servings / 2,150 mg complex + 180 mcg K2 MK-7，仅供核对不直接作包装生成参考） |
+| 成分表事实证据 | `nutrisecret-formula.png`（清晰 Supplement Facts：180 Softgels / Serving Size 3 Softgels / 60 Servings / 2,050 mg complex（含 100 mg CoQ10 Ubiquinol）+ 180 mcg K2 MK-7，仅供核对不直接作包装生成参考） |
 | 手机商品页重拍 | `nutrisecret-product-detail-page.png`（TikTok Shop `NutriSecret Shop` 陈年大蒜商品详情页） |
 | 竞品识别与残留质检 | `competitors/resilia-pouch-source.jpg`（Resilia Aged Odorless Garlic 正面立袋） |
 | 原片检测锚点 | `detection/resilia-anchor.png` + `detection/gemini-prompt.txt` |
