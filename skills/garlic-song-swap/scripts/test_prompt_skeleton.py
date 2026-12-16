@@ -75,11 +75,11 @@ class SkeletonTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "绿色玻璃小瓶"):
             workflow.check_five_section_prompt(other, 2, "S1")
 
-    def test_pour_stage_keeps_four_ruby_softgels(self):
+    def test_pour_stage_keeps_three_ruby_softgels(self):
         skeleton = ps.build("pouch_and_softgels", COMPETITOR, ["pouch_pour_softgels"])
-        self.assertIn("4粒半透明宝石红色椭圆形软胶囊", skeleton)
+        self.assertIn("3粒半透明宝石红色椭圆形软胶囊", skeleton)
         with self.assertRaisesRegex(ValueError, "pouch_pour_softgels"):
-            ps.check_against_skeleton(filled(skeleton).replace("将4粒半透明宝石红色椭圆形软胶囊轻倒入", "将2粒胶囊倒入"), skeleton)
+            ps.check_against_skeleton(filled(skeleton).replace("将3粒半透明宝石红色椭圆形软胶囊轻倒入", "将2粒胶囊倒入"), skeleton)
 
 
 if __name__ == "__main__":

@@ -48,7 +48,7 @@ class OutlinedCaptionRenderTests(unittest.TestCase):
         self.assertGreaterEqual(st["letter"], 16)
 
     def test_clean_line_preserves_compounds_numbers_and_fixes_glued_i(self):
-        words = ["two", "four", "softgels", "soft", "gels", "every", "morning", "i", "take", "started", "fighting", "if", "the", "link", "30-day", "money-back", "guarantee", "dark", "pouch", "else"]
+        words = ["two", "three", "four", "softgels", "soft", "gels", "every", "morning", "i", "take", "started", "fighting", "if", "the", "link", "30-day", "money-back", "guarantee", "dark", "pouch", "else"]
         self.assertEqual(cr.clean_line("TWO SOFT GELS-", words, outlined=True), "TWO SOFT GELS")
         self.assertEqual(cr.clean_line("30-DAY MONEY-BACK", words, outlined=True), "30-DAY MONEY-BACK")
         self.assertEqual(cr.clean_line("ITAKE TWO", words, outlined=True), "I TAKE TWO")
@@ -60,11 +60,11 @@ class OutlinedCaptionRenderTests(unittest.TestCase):
         self.assertEqual(cr.clean_line("MORNING SINCE D", words, outlined=True), "MORNING SINCE I")
 
     def test_karaoke_remap_preserves_brand_case_and_serving_size(self):
-        mapping = {"resilia": "NutriSecret", "two": "four"}
+        mapping = {"resilia": "NutriSecret", "two": "three"}
         self.assertEqual(cr.karaoke_remap("OF RESILIA", mapping), "OF NUTRISECRET")
-        self.assertEqual(cr.karaoke_remap("TWO SOFT GELS", mapping), "FOUR SOFT GELS")
-        self.assertEqual(cr.karaoke_remap("TWO OF THESE", mapping), "FOUR OF THESE")
-        self.assertEqual(cr.karaoke_remap("I TAKE TWO", mapping), "I TAKE FOUR")
+        self.assertEqual(cr.karaoke_remap("TWO SOFT GELS", mapping), "THREE SOFT GELS")
+        self.assertEqual(cr.karaoke_remap("TWO OF THESE", mapping), "THREE OF THESE")
+        self.assertEqual(cr.karaoke_remap("I TAKE TWO", mapping), "I TAKE THREE")
 
     def test_style_from_matches_condensed_anton_with_cyan_word_highlight(self):
         anton = str(Path(__file__).resolve().parents[1] / "assets" / "fonts" / "Anton-Regular.ttf")

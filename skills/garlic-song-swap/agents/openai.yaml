@@ -1,4 +1,4 @@
 interface:
   display_name: "音乐剧-resilia大蒜换NutriSecret大蒜 v1.1.0"
-  short_description: "原生零 Gemini 时间码识别、非整数帧静默无损转 30fps CFR、100x MiniMax H3 standard 768P 换品（Resilia/竞品袋换 NutriSecret 240 粒大蒜自立袋与 4 粒宝石红软胶囊；纯掌心 2 粒特写保留原片）、APIMART Suno 改词嫁接回原曲、像素级原样补字幕与同步对比看板"
-  default_prompt: "使用 音乐剧-resilia大蒜换NutriSecret大蒜 在当前窗口独立处理本次陈年大蒜原片：非整数帧静默无损音轨转严格 30fps CFR；按 next 依次制作并交付；视频生成固定走 100x MiniMax H3 standard 768P；纯掌心 2 粒软胶囊且无竞品袋镜头直接保留原片，其余含袋/倒粒软胶囊镜头换成 NutriSecret 红棕米白自立袋与 4 粒宝石红软胶囊；原曲不重唱，仅 Suno 走 APIMART 把品牌（Resilia→NutriSecret）、服用量（two→four）与冲突粒数/剂量/非我方成分句嫁接回原曲（发酵工艺、S-allylcysteine、dark amber、包装颜色词、常规折扣与质保不改）；生成段与保留镜头按原片字体/字号/黑描边/逐词彩色高亮/固定基线像素级重画改词字幕，漂浮水印盖 NUTRISECRET，交付后可起同步对比看板。"
+  short_description: "原生零 Gemini 时间码识别、非整数帧静默无损转 30fps CFR、100x MiniMax H3 standard 768P 换品（Resilia/竞品袋换 NutriSecret 180 粒大蒜自立袋与 3 粒宝石红软胶囊；纯掌心 2 粒特写保留原片）、APIMART Suno 改词嫁接回原曲、像素级原样补字幕与单页三栏同步对比看板"
+  default_prompt: "使用 音乐剧-resilia大蒜换NutriSecret大蒜 在当前窗口独立处理本次陈年大蒜原片：非整数帧静默无损音轨转严格 30fps CFR；按 next 依次制作并交付；视频生成固定走 100x MiniMax H3 standard 768P；纯掌心 2 粒软胶囊且无竞品袋镜头直接保留原片，其余含袋/倒粒软胶囊镜头换成 NutriSecret 红棕米白自立袋与 3 粒宝石红软胶囊；原曲不重唱，仅 Suno 走 APIMART 把品牌（Resilia→NutriSecret）、服用量（two→three）与冲突粒数/剂量/非我方成分句嫁接回原曲（发酵工艺、S-allylcysteine、dark amber、包装颜色词、常规折扣与质保不改）；生成段与保留镜头按原片字体/字号/黑描边/逐词彩色高亮/固定基线像素级重画改词字幕，漂浮水印盖 NUTRISECRET，每批交付后必起单页三栏同步对比看板。"

@@ -1,6 +1,6 @@
 # 音乐剧-resilia大蒜换NutriSecret大蒜（Antigravity 插件）
 
-把英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 **NutriSecret® Aged Odorless Garlic（240 Softgels，60-Day Supply，每份 4 粒含 2,150 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）** 成片。识别、看片、写五段式提示词由 Antigravity Agent 原生完成（零外部 Gemini 调用），视频生成走 100x `100x-minimax-h3`（`standard` / `768P` / `9:16`），改词嫁接走 APIMART Suno，并内置像素级原样补改词字幕与同步对比看板。
+把英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 **NutriSecret® Aged Odorless Garlic（180 Softgels，60-Day Supply，每份 3 粒含 2,150 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）** 成片。识别、看片、写五段式提示词由 Antigravity Agent 原生完成（零外部 Gemini 调用），视频生成走 100x `100x-minimax-h3`（`standard` / `768P` / `9:16`），改词嫁接走 APIMART Suno，并内置像素级原样补改词字幕与单页三栏同步对比看板。
 
 完整流程见 [SKILL.md](skills/garlic-song-swap/SKILL.md)。
 
@@ -38,9 +38,9 @@ git -C ~/.gemini/config/plugins/garlic-song-swap pull
 
 | 资产路径 | 用途 |
 |---|---|
-| `assets/product/pouch-views.png` | 无手正面 + 背面高清拼接参考图（240 粒深红棕配米白自立袋） |
+| `assets/product/pouch-views.png` | 无手正面 + 背面高清拼接参考图（180 粒深红棕配米白自立袋） |
 | `assets/product/pouch-hand-scale.png` | 实拍真手持袋正反面比例参考图 |
-| `assets/product/softgels-hand.png` | 掌心 4 粒半透明宝石红色椭球软胶囊参考图 |
+| `assets/product/softgels-hand.png` | 掌心半透明宝石红色椭球软胶囊外观与大小参考图（目标粒数按每份 3 粒生成） |
 | `assets/nutrisecret-product-detail-page.png` | 手机屏幕下单详情页参考图 |
 | `assets/nutrisecret-formula.png` | 产品成分表参考图 |
 | `assets/detection/resilia-anchor.png`、`assets/competitors/resilia-pouch-source.jpg` | Resilia 大蒜竞品袋检测锚点（仅用于识别与残留质检，绝不送入生成） |

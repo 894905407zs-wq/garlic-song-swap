@@ -1,6 +1,6 @@
 ---
 name: 音乐剧-resilia大蒜换NutriSecret大蒜
-description: "音乐剧-resilia大蒜换NutriSecret大蒜（原 garlic-song-swap，Antigravity 原生零 Gemini 版）：把英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 NutriSecret® Aged Odorless Garlic（240 Softgels，60-Day Supply，每份 4 粒含 2,150 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）成片。所有视觉与音频识别/审片步骤均由当前 Antigravity Agent 直接用 read_file 看视频/帧板与听音轨执行（零外部 Gemini/Flash/Aiberm）；非整数帧率或 VFR 原片在 init 时静默无损音轨转为严格 30fps CFR 后一并全量执行；每段原片去字幕作参考，agent 写五段式提示词，视频生成固定只走 100x 渠道 `100x-minimax-h3`（`standard` / `768P` / `9:16`），禁用外部 APIMART 视频生成，有穿帮只重做那一个镜头；纯掌心/指尖 2 粒软胶囊且无竞品袋/无品牌字的特写镜头直接保留原片，其余需要换画面的软胶囊/倒粒镜头统一换成 4 粒半透明宝石红色软胶囊；原曲不重唱，仅 Suno replaceMusic 走 APIMART 只把品牌名（Resilia → NutriSecret）、服用量（two softgels / two of these → four softgels / four of these）、冲突粒数/总剂量/供应天数、冲突剂型与非我方成分句嫁接回原曲（20 个月发酵工艺与 S-allylcysteine 科普机制、dark amber、包装颜色词、常规折扣与质保期不改）；原时间轴回剪，生成段与保留镜头均按原片字体/字号/黑描边/逐词彩色高亮/固定基线像素级重画改词字幕，漂浮水印盖 NUTRISECRET；每批任务终审后必须交付单页三栏 Range HTTP 批量审片看板（`compare_board.py --runs ... --serve`，无首页跳转，左侧批量视频导览 + 顶部实时词级改词对照条 + 右侧跟随播放自动跳转与逐段意见输入框 + 一键复制全部意见）。触发词：音乐剧-resilia大蒜换NutriSecret大蒜、garlic-song-swap、Resilia 大蒜换 NutriSecret、大蒜音乐剧换品、陈年大蒜换品。"
+description: "音乐剧-resilia大蒜换NutriSecret大蒜（原 garlic-song-swap，Antigravity 原生零 Gemini 版）：把英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 NutriSecret® Aged Odorless Garlic（180 Softgels，60-Day Supply，每份 3 粒含 2,150 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）成片。所有视觉与音频识别/审片步骤均由当前 Antigravity Agent 直接用 read_file 看视频/帧板与听音轨执行（零外部 Gemini/Flash/Aiberm）；非整数帧率或 VFR 原片在 init 时静默无损音轨转为严格 30fps CFR 后一并全量执行；每段原片去字幕作参考，agent 写五段式提示词，视频生成固定只走 100x 渠道 `100x-minimax-h3`（`standard` / `768P` / `9:16`），禁用外部 APIMART 视频生成，有穿帮只重做那一个镜头；纯掌心/指尖 2 粒软胶囊且无竞品袋/无品牌字的特写镜头直接保留原片，其余需要换画面的软胶囊/倒粒镜头统一换成 3 粒半透明宝石红色软胶囊；原曲不重唱，仅 Suno replaceMusic 走 APIMART 只把品牌名（Resilia → NutriSecret）、服用量（two softgels / two of these → three softgels / three of these）、冲突粒数/总剂量/供应天数、冲突剂型与非我方成分句嫁接回原曲（20 个月发酵工艺与 S-allylcysteine 科普机制、dark amber、包装颜色词、常规折扣与质保期不改）；原时间轴回剪，生成段与保留镜头均按原片字体/字号/黑描边/逐词彩色高亮/固定基线像素级重画改词字幕，漂浮水印盖 NUTRISECRET；每批任务终审后必须交付单页三栏 Range HTTP 批量审片看板（`compare_board.py --runs ... --serve`，无首页跳转，左侧批量视频导览 + 顶部实时词级改词对照条 + 右侧跟随播放自动跳转与逐段意见输入框 + 一键复制全部意见）。触发词：音乐剧-resilia大蒜换NutriSecret大蒜、garlic-song-swap、Resilia 大蒜换 NutriSecret、大蒜音乐剧换品、陈年大蒜换品。"
 metadata:
   version: "1.1.0"
 ---
@@ -36,14 +36,14 @@ metadata:
 
 - **非整数帧率 / VFR 自动规范化**：遇到 `29.97fps`、`23.976fps` 或 VFR 原片不再阻塞询问——`production_orchestrator.py init` 自动静默以无损音轨（`-c:a copy` / 无损 `alac`）转为严格 `30fps` CFR（`RUN/normalized-source-cfr30.mp4`）后一并全量执行。整数 CFR（如 `24fps`）直接沿用原帧率。
 - **识别**：只用包内固定锚点图（Resilia Aged Odorless Garlic 自立袋）与规则；**纯掌心/指尖托着 2 粒软胶囊且画面无竞品袋/无品牌字/无滴管的特写镜头直接原片保留**；手机商品页**整镜头重新生成**，不贴屏；故事里别品牌产品（如 TRT/蛋白粉等）不换、唱词不改；替换区间对齐镜头切点；烧码副本只供检测，其余一律用无时间码原片。
-- **产品形态与动作**：严格按 [产品与动作](references/product-rules.md)（竞品袋/瓶换 **1 袋 NutriSecret 红棕/砖红配米白正面自立拉链袋**；所有进入换画面的软胶囊/倒粒/袋前摆粒镜头统一改为 **4 粒半透明宝石红色椭圆形软胶囊**，挂 `softgels-hand.png`；**画面里不撕袋**；袋子正面朝镜头，不给背面成分表特写；画面只有 1 袋产品，多袋陈列只放 1 袋；不写勺子/滴管/厘米数/"与原袋大小一致"）。自封袋默认给无手正反图（`pouch-views.png`）+ 手持比例图（`pouch-hand-scale.png`）两张；纯无手桌面静物袋若引出多余手可改单给 `pouch_views_only`。
+- **产品形态与动作**：严格按 [产品与动作](references/product-rules.md)（竞品袋/瓶换 **1 袋 NutriSecret 红棕/砖红配米白正面自立拉链袋**；所有进入换画面的软胶囊/倒粒/袋前摆粒镜头统一改为 **3 粒半透明宝石红色椭圆形软胶囊**，挂 `softgels-hand.png`；**画面里不撕袋**；袋子正面朝镜头，不给背面成分表特写；画面只有 1 袋产品，多袋陈列只放 1 袋；不写勺子/滴管/厘米数/"与原袋大小一致"）。自封袋默认给无手正反图（`pouch-views.png`）+ 手持比例图（`pouch-hand-scale.png`）两张；纯无手桌面静物袋若引出多余手可改单给 `pouch_views_only`。
 - **视频生成**：**固定只走 100x 渠道**（`--channel x100`，默认 **`100x-minimax-h3`** / **`standard`** / **`768P`** / `9:16` / `reference` 模式；单段参考视频 ≤19 MB；4～15 整数秒；**禁用外部 APIMART 视频生成**）。参考视频保留竞品不抹，只上传实拍产品图；五段式必须按 `prompt_skeleton.py` 骨架写完整，**每个有自封袋或软胶囊的镜头必写「大小参照：」**（先比人脸再比最近实际物件，禁止拿竞品做参照）。每段一次付费生成；穿帮只重做那一镜再接回，同一处最多 3 次；道具旧品牌字用 `brand_text_fix.py` 改字。
 - **只找穿帮**：只拦明显比例失调、背面/侧面当正面、Resilia 竞品残留、手凭空出现、袋子飘在空中或画面撕袋、双面拼图被照搬成两袋等硬伤；比例差不多、自然透视、小字轻微乱码不算瑕疵。修不掉的如实记进 `known_defects`。
 - **改词与 Suno 嫁接**：
   - **必改**：
     - 品牌名：`Resilia`（4 音节）→ **`NutriSecret`**（4 音节，完美对齐）；
-    - **服用量**：`two softgels` / `two of these` / `two every morning` → **`four softgels`** / **`four of these`** / **`four every morning`**（单音节 `two` → `four` 完美对拍）；
-    - **冲突粒数 / 总剂量 / 供应天数**：如 `60 softgels` → `240 softgels`、`30-day / one-month supply` → `60-day / two-month supply`、竞品冲突毫克数 → `2,150 milligrams` / `1,200 milligrams garlic extract` / `200 milligrams ubiquinol`；
+    - **服用量**：`two softgels` / `two of these` / `two every morning` → **`three softgels`** / **`three of these`** / **`three every morning`**（单音节 `two` → `three` 完美对拍）；
+    - **冲突粒数 / 总剂量 / 供应天数**：如 `60 softgels` → `180 softgels`、`30-day / one-month supply` → `60-day / two-month supply`、竞品冲突毫克数 → `2,150 milligrams` / `1,200 milligrams garlic extract` / `200 milligrams ubiquinol`；
     - 非软胶囊/非袋装时的形态与用法词（如 `drops`/`bottle` → `softgels`/`pouch`）；
     - NutriSecret 不含的**其他**点名成分；
     - 买 X 送 Y 等赠送促销（直接删掉）。
@@ -52,8 +52,8 @@ metadata:
     - **`dark amber` 与包装颜色词不改**：如 `dark amber`、`dark pouch`、`white pouch`、`red pouch` 一律保留原唱；
     - **常规折扣与质保期不改**：如 `limited sale`、`70% off`、`30-day money-back guarantee`、`link below` 一律保留原唱；
     - 我方已含成分（`Aged Odorless Garlic`、`CoQ10 Ubiquinol`、`Olive Leaf`、`Black Seed Oil`、`Vitamin K2 MK-7`）、血管功效机制与故事台词全部原样保留；保持原语言不翻译。
-  - **只有 Suno 唱词嫁接走 APIMART**，只重唱改动句（prompt 与 infill_lyrics 只写新词），整段混音拼回不分轨；2 条候选都听写并用 `read_file` 核听选优，品牌名 `NutriSecret` 与 `four` 必须清晰可辨；仅清楚唱旧词时重提（首次 + 最多 3 次），未改动词含糊不重提。
-- **回剪与像素级原样补字幕**：原时间轴只剪删除段不变速；生成段（`caption_render.py`）与保留镜头改词（`caption_fix.py`）均自动像素级识别并拟合原片字幕样式——同时支持①**黑描边 + 逐词彩色高亮型**（如 TikTok/CapCut 窄粗体大写 `Anton 49px` + 4px 纯黑描边 + 青色 `#3ADDEE` 逐词高亮，按像素 IoU 自动匹配字体/字号/描边厚度/全大写/逐帧高亮词索引并无损映射到改词新词）、②**黑描边固定基线型**（如 `Helvetica Neue Medium 24px` + 2px 纯黑描边 + 柔影，自动救回亮背景与 ASR 漏听词并保留引号/连字符/百分号）、③**卡拉 OK 圆角色块高亮型**；全片锁死统一居中与基线、按 `lyrics-map.json` 用改词后的新词补字幕（如 `TWO SOFT GELS` → `FOUR SOFT GELS`、`OF RESILIA` → `OF NUTRISECRET`）；若原片带漂浮水印则盖白色 `NUTRISECRET`（无水印原片跳过盖印），袋面印刷不算水印。
+  - **只有 Suno 唱词嫁接走 APIMART**，只重唱改动句（prompt 与 infill_lyrics 只写新词），整段混音拼回不分轨；2 条候选都听写并用 `read_file` 核听选优，品牌名 `NutriSecret` 与 `three` 必须清晰可辨；仅清楚唱旧词时重提（首次 + 最多 3 次），未改动词含糊不重提。
+- **回剪与像素级原样补字幕**：原时间轴只剪删除段不变速；生成段（`caption_render.py`）与保留镜头改词（`caption_fix.py`）均自动像素级识别并拟合原片字幕样式——同时支持①**黑描边 + 逐词彩色高亮型**（如 TikTok/CapCut 窄粗体大写 `Anton 49px` + 4px 纯黑描边 + 青色 `#3ADDEE` 逐词高亮，按像素 IoU 自动匹配字体/字号/描边厚度/全大写/逐帧高亮词索引并无损映射到改词新词）、②**黑描边固定基线型**（如 `Helvetica Neue Medium 24px` + 2px 纯黑描边 + 柔影，自动救回亮背景与 ASR 漏听词并保留引号/连字符/百分号）、③**卡拉 OK 圆角色块高亮型**；全片锁死统一居中与基线、按 `lyrics-map.json` 用改词后的新词补字幕（如 `TWO SOFT GELS` → `THREE SOFT GELS`、`OF RESILIA` → `OF NUTRISECRET`）；若原片带漂浮水印则盖白色 `NUTRISECRET`（无水印原片跳过盖印），袋面印刷不算水印。
 - **单页三栏批量审片看板必交付（每批必出，禁止首页跳转）**：凡单条或批量任务完成终审交付，**必须**启动 `scripts/compare_board.py --runs RUN1 RUN2 ... --serve --port <空闲端口>`（单条用 `--run RUN --serve`）产出统一单页三栏 Range HTTP 对比看板——**左侧栏**批量视频竖排无刷新切换、**顶部中栏**随播放与跳转实时展示当前段/Suno 改词窗词级改词对照（无需滑动页面）、**中部主区**双播帧同步与「仅连播替换段」、**右侧栏**替换段与纯改词窗随播放自动跳转高亮并内置逐段意见输入框（持久化至 `localStorage` 与 `board_feedback.json`）及「一键复制全部修改意见」。
 
 ## 并行、复用与故障原则

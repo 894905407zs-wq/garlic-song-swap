@@ -63,7 +63,7 @@ OUTLINE_FONT_CANDIDATES = [
 COMMON_SHORT_WORDS = {
     'a', 'i', 'in', 'on', 'of', 'to', 'no', 'so', 'go', 'do', 'my', 'me', 'we', 'he', 'up', 'at', 'by', 'or', 'if', 'it', 'is', 'as', 'be',
     'the', 'and', 'for', 'but', 'not', 'you', 'all', 'can', 'had', 'her', 'was', 'one', 'our', 'out', 'day', 'get', 'has', 'him', 'his',
-    'how', 'man', 'new', 'now', 'old', 'see', 'two', 'four', 'way', 'who', 'boy', 'did', 'its', 'let', 'put', 'say', 'she', 'too', 'use', 'off',
+    'how', 'man', 'new', 'now', 'old', 'see', 'two', 'three', 'four', 'way', 'who', 'boy', 'did', 'its', 'let', 'put', 'say', 'she', 'too', 'use', 'off',
     'stop', 'week', 'same', 'good', 'back', 'long', 'take', 'took', 'held', 'came', 'went', 'said', 'made', 'more', 'most', 'only', 'over',
     'such', 'than', 'that', 'them', 'then', 'this', 'time', 'very', 'when', 'will', 'with', 'your', 'from', 'have', 'been', 'into', 'just',
     'like', 'look', 'make', 'much', 'must', 'name', 'need', 'next', 'open', 'part', 'real', 'rest', 'room', 'side', 'some', 'tell', 'they',

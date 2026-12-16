@@ -2,7 +2,7 @@
   "name": "音乐剧-resilia大蒜换NutriSecret大蒜",
   "displayName": "音乐剧-resilia大蒜换NutriSecret大蒜",
   "version": "1.1.0",
-  "description": "音乐剧-resilia大蒜换NutriSecret大蒜：将英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 NutriSecret® Aged Odorless Garlic（240 Softgels，60-Day Supply，每份 4 粒含 2,150 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）成片，内置原生时间码识别、100x MiniMax H3 换镜、APIMART Suno 自动分段改词嫁接、三模式像素级原样补字幕与同步对比看板。",
+  "description": "音乐剧-resilia大蒜换NutriSecret大蒜：将英语或西语的竞品陈年无味大蒜软胶囊音乐剧广告（如 Resilia Aged Odorless Garlic）换成 NutriSecret® Aged Odorless Garlic（180 Softgels，60-Day Supply，每份 3 粒含 2,150 mg 四合一活性复合物 + 180 mcg 维生素 K2 MK-7）成片，内置原生时间码识别、100x MiniMax H3 换镜、APIMART Suno 自动分段改词嫁接、三模式像素级原样补字幕与单页三栏同步对比看板。",
   "suggestedPrompts": [
     "使用 音乐剧-resilia大蒜换NutriSecret大蒜 将这条 Resilia 大蒜音乐剧广告换成 NutriSecret 成片",
     "先听写并检查这条陈年大蒜音乐剧广告的歌词冲突点（品牌/服用量/粒数/剂量/成分）",

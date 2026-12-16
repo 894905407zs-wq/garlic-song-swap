@@ -73,8 +73,8 @@
     },
     {
       "path": "assets/product-profile.json",
-      "sha256": "32e016b1f37d506d80fa4e65c2a7ff41cf40ada199ffcdab5eafca4bc7d7292e",
-      "bytes": 9037,
+      "sha256": "c76efb9634443bcb56623598c6b2f2caeb9ab55934dc413add7cd6e2644c09cf",
+      "bytes": 9095,
       "roles": [
         "product_facts"
       ]

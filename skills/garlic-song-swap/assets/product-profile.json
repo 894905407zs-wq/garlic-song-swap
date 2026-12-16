@@ -44,12 +44,12 @@
   "packaging": {
     "outer": "terracotta/brick-red framed stand-up resealable pouch with off-white front center panel and deep terracotta/brick-red back panel",
     "relative_scale": "compact stand-up zip pouch, visibly smaller than a full adult face: when held beside an adult face at the same distance, pouch height spans roughly hairline to lower jaw/chin (about 85-90% of adult face height, slightly shorter than the full face) and pouch width is visibly narrower than face width (about 70-80% of adult face width); four fingers gripping a bottom corner cover over half the bottom width; never write centimetre numbers in prompts",
-    "inner": "240 translucent ruby-red oval softgels",
-    "units_per_pouch": 240,
+    "inner": "180 translucent ruby-red oval softgels",
+    "units_per_pouch": 180,
     "servings_per_container": 60,
-    "serving_size": "4 softgels daily, preferably with a meal",
+    "serving_size": "3 softgels daily, preferably with a meal",
     "active_complex_claim_as_printed": "2,150 mg per serving (4-ingredient active complex: garlic extract 1,200 mg + olive leaf extract 500 mg + black seed oil 250 mg + CoQ10 ubiquinol 200 mg; excludes 180 mcg Vitamin K2 MK-7)",
-    "softgel": "translucent ruby-red smooth oval softgel, roughly the length of an adult thumb pad, taken 4 softgels daily",
+    "softgel": "translucent ruby-red smooth oval softgel, roughly the length of an adult thumb pad, taken 3 softgels daily",
     "front_badges": [
       "Heart Health*",
       "Circulatory Support*",
@@ -63,7 +63,7 @@
       "GMP Certified Facility"
     ]
   },
-  "usage_for_action_adaptation": "show the sealed or already-unzipped resealable NutriSecret Aged Odorless Garlic pouch (never tear the pouch open on screen); pouring and tabletop softgel shots in replaced segments show 4 translucent ruby-red oval softgels gently tipped into an open palm or placed beside the pouch; intake in rewritten dropper/bottle shots is swallowing 4 ruby-red softgels normally (with water or natural hand-to-mouth motion). Pure palm/fingertip close-ups showing only 2 softgels with NO competitor pouch, NO brand text, and NO dropper are kept untouched from the source film.",
+  "usage_for_action_adaptation": "show the sealed or already-unzipped resealable NutriSecret Aged Odorless Garlic pouch (never tear the pouch open on screen); pouring and tabletop softgel shots in replaced segments show 3 translucent ruby-red oval softgels gently tipped into an open palm or placed beside the pouch; intake in rewritten dropper/bottle shots is swallowing 3 ruby-red softgels normally (with water or natural hand-to-mouth motion). Pure palm/fingertip close-ups showing only 2 softgels with NO competitor pouch, NO brand text, and NO dropper are kept untouched from the source film.",
   "ingredients_as_printed": [
     {
       "name": "Garlic (Allium sativum) Bulb Extract",
@@ -115,7 +115,7 @@
         "coq10 ubiquinol"
       ],
       "amount_mg": 200,
-      "standardized": "200 mg ubiquinol per four-softgel serving"
+      "standardized": "200 mg ubiquinol per three-softgel serving"
     },
     {
       "name": "Vitamin K (as Menaquinone-7 [MK-7])",
@@ -144,8 +144,8 @@
   "lyric_rules": {
     "must_change": [
       "competitor brand name (e.g. Resilia -> NutriSecret, 4 syllables to 4 syllables)",
-      "serving size count (e.g. two softgels -> four softgels; two of these -> four of these; two every morning -> four every morning; 1 syllable to 1 syllable)",
-      "conflicting pouch count / supply duration / milligram dosage (e.g. 60 softgels -> 240 softgels; 30-day / one-month supply -> 60-day / two-month supply; conflicting mg claims -> 2,150 mg / 1,200 mg garlic extract / 200 mg ubiquinol)",
+      "serving size count (e.g. two softgels -> three softgels; two of these -> three of these; two every morning -> three every morning; 1 syllable to 1 syllable)",
+      "conflicting pouch count / supply duration / milligram dosage (e.g. 60 softgels -> 180 softgels; 30-day / one-month supply -> 60-day / two-month supply; conflicting mg claims -> 2,150 mg / 1,200 mg garlic extract / 200 mg ubiquinol)",
       "conflicting dosage form or container if source is not pouch+softgels (e.g. drops/dropper/tincture -> softgels; bottle -> pouch)",
       "named ingredients absent from NutriSecret other than aged-garlic fermentation/SAC educational lines (swap to aged garlic / CoQ10 ubiquinol / olive leaf / black seed oil / vitamin K2)",
       "buy-X-get-Y free-gift promotions (delete phrase or mark deleted: true)"
@@ -162,14 +162,14 @@
     "formula": "Transcribed from user-supplied nutrisecret-formula.png and pouch-views.png; these are supplied label facts, not independently verified efficacy claims.",
     "gelatin": "Capsule shell contains Gelatin — never describe NutriSecret as vegan.",
     "distributor": "Distributed by Apex Ads Inc, 1500 N Grant St Ste 1296C, Denver, CO 80203, USA.",
-    "phone_page": "Fixed user-approved TikTok Shop NutriSecret Shop visual reference ($24.85, Pack of 1 / 240 softgels), not live pricing or shipping information.",
+    "phone_page": "Fixed user-approved TikTok Shop NutriSecret Shop visual reference ($24.85, Pack of 1 / 180 softgels target spec), not live pricing or shipping information.",
     "face_scale_calibration": "Relative face-to-pouch scale calibrated from the user's real selfie holding the pouch beside an adult face (not uploaded directly to generation because the front-camera selfie was horizontally mirrored)."
   },
   "physical_rules": [
-    "one pouch only in frame (plus 4 translucent ruby-red softgels when the replaced shot shows softgels); never duplicate multiple competitor pouches",
+    "one pouch only in frame (plus 3 translucent ruby-red softgels when the replaced shot shows softgels); never duplicate multiple competitor pouches",
     "pure palm/fingertip close-ups showing only 2 softgels with NO competitor pouch, NO brand logo, and NO dropper are kept untouched from the source film",
     "the pouch stands upright on its flat gusset bottom or is held naturally by one or both hands with the front NutriSecret AGED ODORLESS GARLIC panel facing the camera",
-    "never tear the pouch on screen; start either sealed or with the zip-top neatly open when pouring 4 softgels",
+    "never tear the pouch on screen; start either sealed or with the zip-top neatly open when pouring 3 softgels",
     "no dropper, pipette, spoon, or Resilia / competitor packaging anywhere in the generated shot",
     "the hand trajectory follows the source shot; grip and scale match pouch-hand-scale.png and in-shot face/hand/object size references",
     "the pouch faces the camera with its front panel; never present the back Supplement Facts panel"
@@ -182,6 +182,6 @@
     "pouch_views_only": "assets/product/pouch-views.png",
     "softgels": "assets/product/softgels-hand.png",
     "screen_page": "assets/nutrisecret-product-detail-page.png",
-    "note": "Default pouch shots upload both pouch-views.png (appearance) and pouch-hand-scale.png (hand scale & grip); pure tabletop no-hand shots may use pouch_views_only if a ghost hand appears; softgels-hand.png depicts 4 translucent ruby-red oval softgels in an open palm."
+    "note": "Default pouch shots upload both pouch-views.png (appearance) and pouch-hand-scale.png (hand scale & grip); pure tabletop no-hand shots may use pouch_views_only if a ghost hand appears; softgels-hand.png provides ruby-red oval softgel appearance and size reference (generate exactly 3 softgels per serving)."
   }
 }

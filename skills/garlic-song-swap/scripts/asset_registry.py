@@ -8,7 +8,7 @@ from runtime_state import atomic_json, file_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = {
-    # Approved NutriSecret Aged Odorless Garlic (240 Softgels, 4/day) fixed assets.
+    # Approved NutriSecret Aged Odorless Garlic (180 Softgels, 3/day) fixed assets.
     # Default pouch shots get BOTH pouch-views.png (no-hand front/back appearance) and pouch-hand-scale.png (hand scale & grip).
     'assets/product/pouch-views.png': ['product_pouch', 'default_pouch_reference', 'pouch_views'],
     'assets/product/pouch-hand-scale.png': ['product_pouch', 'default_pouch_reference', 'pouch_hand_scale'],
