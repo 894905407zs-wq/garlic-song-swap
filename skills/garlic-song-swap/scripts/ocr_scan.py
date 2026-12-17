@@ -36,7 +36,16 @@ def _get_ocr():
                 "rapidocr-onnxruntime is required for cross-platform OCR on Windows/Linux; "
                 "install via `pip install rapidocr-onnxruntime` or run `scripts/bootstrap.py`"
             ) from exc
-        _OCR_ENGINE = RapidOCR()
+        _cuda = {}
+        try:
+            import gpu_env
+            if gpu_env.ort_cuda():   # NVIDIA card on the cloud worker; the library falls back to CPU by itself if CUDA does not start
+                _cuda = {"det_use_cuda": True, "cls_use_cuda": True, "rec_use_cuda": True}
+                gpu_env.note("RapidOCR", f"NVIDIA card {gpu_env.device_id()} requested")
+        except ImportError:
+            pass
+        _OCR_ENGINE = RapidOCR(**_cuda)
+        if _cuda: _OCR_ENGINE = gpu_env.Serialized(_OCR_ENGINE)   # one thread at a time on the card
     return _OCR_ENGINE
 
 

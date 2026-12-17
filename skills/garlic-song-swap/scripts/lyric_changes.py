@@ -69,7 +69,7 @@ def transcribe(audio: Path, output: Path, language: str) -> dict:
     from faster_whisper import WhisperModel
     _wt = int(os.environ.get("REPLACE_PRODUCT_FFMPEG_THREADS") or os.environ.get("OMP_NUM_THREADS") or "4")
     try:
-        model = WhisperModel("medium", device="cpu", compute_type="int8", cpu_threads=_wt, local_files_only=True)
+        model = __import__("gpu_env").whisper_model("medium", cpu_threads=_wt, local_files_only=True)
     except Exception as exc:  # the medium model is the only one that does not hallucinate on sung audio
         raise LyricError(f"local faster-whisper medium is not cached ({exc}); prepare it once, nothing was uploaded") from exc
     segments, _ = model.transcribe(str(audio), language=language, word_timestamps=True, beam_size=5)

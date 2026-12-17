@@ -326,7 +326,7 @@ def medium_words(path: Path, language: str) -> list[dict] | None:
         with _asr_lock:
             if "model" not in _medium:
                 _wt = int(os.environ.get("REPLACE_PRODUCT_FFMPEG_THREADS") or os.environ.get("OMP_NUM_THREADS") or "4")
-                _medium["model"] = WhisperModel("medium", device="cpu", compute_type="int8", cpu_threads=_wt, local_files_only=True)
+                _medium["model"] = __import__("gpu_env").whisper_model("medium", cpu_threads=_wt, local_files_only=True)
             segments, _ = _medium["model"].transcribe(str(path), language=language, word_timestamps=True, beam_size=5)
             return [{"word": w.word.strip(), "start": w.start, "end": w.end} for seg in segments for w in seg.words or []]
     except Exception:
